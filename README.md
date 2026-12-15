@@ -55,6 +55,7 @@ bundle discovery and distribution.
 | [Cipher 3.2.2-testnet](https://github.com/oasisprotocol/cipher-paratime/releases/download/v3.2.2-testnet/cipher-paratime.orc)         | aa424b14c14a58274372ff710702d08f3a2261808d00d3a6e132534949309320 |
 | [Cipher 3.2.1-testnet](https://github.com/oasisprotocol/cipher-paratime/releases/download/v3.2.1-testnet/cipher-paratime.orc)         | c3580cc119821926478135974cfe705d291042e4010a0f3b1173c98e6223e155 |
 | [Cipher 3.2.0-testnet](https://github.com/oasisprotocol/cipher-paratime/releases/download/v3.2.0-testnet/cipher-paratime.orc)         | 3e5b5c266b9db4f67ca7b3f8e235eab37ce569cffa93bc3e01e15c3a23b9ccc9 |
+| [Emerald 12.0.0-testnet](https://github.com/oasisprotocol/emerald-paratime/releases/download/v12.0.0-testnet/emerald-paratime.orc)    | 092104bec9757e74266849976fd22b67464f5052eaaf8c92794b398413575409 |
 
 ## Verify Metadata
 
