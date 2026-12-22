@@ -22,6 +22,7 @@ bundle discovery and distribution.
 | [Cipher 3.4.0](https://github.com/oasisprotocol/cipher-paratime/releases/download/v3.4.0/cipher-paratime.orc)         | 6e4f58b24736486523af93f48cbc212178c656dd25c56c9b31c4c2434c928840 |
 | [Cipher 3.3.3](https://github.com/oasisprotocol/cipher-paratime/releases/download/v3.3.3/cipher-paratime.orc)         | 41ac2fffbf18a5481bb020e3f3f113f755efed1334be2c426f3da9d30d470897 |
 | [Cipher 3.2.2](https://github.com/oasisprotocol/cipher-paratime/releases/download/v3.2.2/cipher-paratime.orc)         | e653d9fc0cc950ce018dc11b36ade72b5fc322d70e78501549a89e60ed22ded0 |
+| [Emerald 12.0.0](https://github.com/oasisprotocol/emerald-paratime/releases/download/v12.0.0/emerald-paratime.orc)    | 76550ac67965f1d6d6dd0d693b3954051c3070ab0b6e9f493c3753b1b840ff52 |
 
 ### Testnet
 
